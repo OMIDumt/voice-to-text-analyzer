@@ -1,0 +1,13 @@
+fastapi>=0.95
+uvicorn[standard]>=0.18
+python-multipart>=0.0.6
+aiofiles>=0.8.0
+pydantic>=1.10
+pydantic-settings>=1.0.0
+openai-whisper>=20230314       # OpenAI whisper (CPU friendly but slow). alternative: faster-whisper
+torch>=1.12.1           # or install appropriate torch for your CUDA/CPU
+transformers>=4.30.0
+yake>=0.4.8
+sqlalchemy>=1.4
+databases[sqlite]>=0.6.0
+python-dotenv>=1.0
